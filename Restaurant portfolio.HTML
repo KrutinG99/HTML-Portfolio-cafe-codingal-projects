@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Foodie Restaurant</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial;
+    }
+
+    body{
+      background:#f5f5f5;
+      text-align:center;
+    }
+
+    nav{
+      background:#ff6600;
+      padding:15px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:15px;
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    section{
+      padding:50px 20px;
+    }
+
+    h1,h2{
+      margin-bottom:15px;
+      color:#333;
+    }
+
+    p{
+      color:#555;
+      font-size:18px;
+    }
+
+    #home{
+      background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836')
+      center/cover no-repeat;
+      color:white;
+      height:90vh;
+
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+    }
+
+    #home h1{
+      font-size:50px;
+      color:white;
+    }
+
+    #home p{
+      color:white;
+      font-size:22px;
+    }
+
+    #menu{
+      background:white;
+    }
+
+    .gallery img{
+      width:250px;
+      height:180px;
+      object-fit:cover;
+      margin:10px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    .contact-box{
+      background:white;
+      width:300px;
+      margin:auto;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px gray;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      padding:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Food Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <h1>Foodie Restaurant</h1>
+    <p>Taste the Best Food</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We provide delicious food with fresh ingredients and quality service.</p>
+  </section>
+
+  <!-- Food Gallery -->
+  <section id="gallery" class="gallery">
+    <h2>Food Gallery</h2>
+
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+
+    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+
+    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+      <p>📍 Bangalore, India</p>
+      <p>📞 +91 9876543210</p>
+      <p>✉ foodie@gmail.com</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Foodie Restaurant</p>
+  </footer>
+
+</body>
+</html>
